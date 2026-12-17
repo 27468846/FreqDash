@@ -124,8 +124,8 @@ public class FloatingService extends Service {
     private void applyMode() {
         modeLabel.setText(currentMode.label);
         modeLabel.setTextColor(currentMode.color);
-        ((GradientDrawable) blockCpu.getBackground()).setStrokeColor(currentMode.color);
-        ((GradientDrawable) blockGpu.getBackground()).setStrokeColor(currentMode.color);
+        ((GradientDrawable) blockCpu.getBackground()).setStroke(2, currentMode.color);
+        ((GradientDrawable) blockGpu.getBackground()).setStroke(2, currentMode.color);
     }
 
     private void refresh() {

@@ -10,7 +10,7 @@ import java.io.InputStream;
 /**
  * 读取内核节点上的 CPU / GPU 当前频率。
  * CPU: /sys/devices/system/cpu/cpuN/cpufreq/{scaling,cpuinfo}_cur_freq (kHz)
- * GPU: /sys/class/devfreq/*/cur_freq 优先，高通 kgsl 节点兜底。
+ * GPU: 优先读取 devfreq 节点 cur_freq，高通 kgsl 节点兜底。
  * 节点不可读时走 su 进程 cat 兜底（App 内 root 通道）。
  */
 public class CpuGpuReader {
