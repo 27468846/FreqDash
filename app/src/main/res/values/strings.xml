@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FreqDash</string>
+    <string name="notify_channel">悬浮窗保活通知</string>
+    <string name="notify_title">FreqDash 正在运行</string>
+    <string name="notify_text">CPU / GPU 频率仪表盘悬浮中，可在通知栏关闭</string>
+</resources>

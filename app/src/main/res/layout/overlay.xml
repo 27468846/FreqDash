@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center"
+    android:background="@color/dash_bg"
+    android:padding="12dp">
+
+    <FrameLayout
+        android:id="@+id/blockCpu"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:background="@drawable/dash_ring">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:gravity="center">
+            <TextView
+                android:id="@+id/cpuFreq"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="--.--"
+                android:textColor="#FFFFFF"
+                android:textSize="30sp"
+                android:textStyle="bold" />
+            <TextView
+                android:id="@+id/cpuUnit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="GHz"
+                android:textColor="#CCCCCC"
+                android:textSize="12sp" />
+            <TextView
+                android:id="@+id/cpuTag"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="CPU"
+                android:textColor="#CCCCCC"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_marginStart="14dp"
+        android:layout_marginEnd="14dp">
+        <TextView
+            android:id="@+id/modeLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="节能模式"
+            android:textColor="@color/eco"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/blockGpu"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:background="@drawable/dash_ring">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:gravity="center">
+            <TextView
+                android:id="@+id/gpuFreq"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="---"
+                android:textColor="#FFFFFF"
+                android:textSize="30sp"
+                android:textStyle="bold" />
+            <TextView
+                android:id="@+id/gpuUnit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="MHz"
+                android:textColor="#CCCCCC"
+                android:textSize="12sp" />
+            <TextView
+                android:id="@+id/gpuTag"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="GPU"
+                android:textColor="#CCCCCC"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

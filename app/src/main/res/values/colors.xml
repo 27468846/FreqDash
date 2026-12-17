@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="eco">#17C3C8</color>
+    <color name="balanced">#F5B81D</color>
+    <color name="perf">#E8442E</color>
+    <color name="awaken">#FF2D55</color>
+    <color name="dash_bg">#CC000000</color>
+</resources>
